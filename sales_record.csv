@@ -1,0 +1,8 @@
+OrderID,Date,Customer,Product,Quantity,Price
+1001,2026-02-01,Ramesh,Laptop,2,70000
+1002,2026-02-01,Sairaj,Mouse,5,500
+1003,2026-03-02,Saish,Keyboard,3,1200
+1004,2026-04-02,Neha,Monitor,2,15000
+1005,2026-04-03,Pranjal,Headphones,4,2000
+1006,2026-04-20,Rajesh,Ipad,1,175000
+1007,2026-07-04,Manasvi,Laptop,10,70000
